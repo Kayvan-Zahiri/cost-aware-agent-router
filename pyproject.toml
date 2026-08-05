@@ -3,6 +3,7 @@ name = "cost-aware-agent-router"
 version = "0.1.0"
 description = "Route agent work by end-to-end cost, with a ceiling that holds on the first call"
 requires-python = ">=3.11"
+license = "MIT"
 dependencies = []
 
 [project.optional-dependencies]
